@@ -1,166 +1,146 @@
 <!DOCTYPE html>
-<!--Doctype indica que el tipo de documentoes HTML-->
-<!--ENTREGABLE 2-->
-<!-- Este desarrollo web es diseñado por Emiliano Medina-->
-
 <html lang="es">
-    <!--Lang esta indicado que es español-->
 <head>
-    <!--Dentro del Head van las configuracionesn de la appo sitio web-->
-
     <meta charset="UTF-8">
-    <!-- esta meta dato permite todos los caracteres-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--El meta dato de viewport para que se adapte a cualquier pantalla-->
-    <meta name="author" content="Emiliano Hazan">
-    <title>RESTAURANTE  EmilianHazan</title>
-    <!--El titulo como voy a aparecer en la web-->
+    <title>RESTAURANTE</title>
+    
     <link rel="stylesheet" href="css/styles.css">
-    <!--El link rel enlaza con la carpeta y el archivo del css-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="header">
+
+  <!-- ENCABEZADO -->
+  <header class="header">
     <div class="container header-inner">
-      <a class="logo" href="#">
-        <img src="img/logo.png" alt="Logo EmilianHazan" height="70" />
+      <a class="logo" href="#inicio">
+        <img src="img/logo.png" alt="Logo Restaurante" height="70" />
       </a>
       <nav class="main-nav" id="mainNav">
         <ul>
-          <li><a href="#menu">Menu</a></li>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#menu">Menú</a></li>
           <li><a href="#reservas">Reservas</a></li>
           <li><a href="#contacto">Contacto</a></li>
-          <li><a class="btn-shop" href="#shop">Shop</a></li>
+          <li><a class="btn-shop" href="#contacto">Shop</a></li>
         </ul>
       </nav>
-      <button id="menuToggle" class= "menu-toggle">☰</button>
+      <button id="menuToggle" class="menu-toggle">☰</button>
     </div>
   </header>
 
-<!-- AQUÍ INICIA EL MAIN   -->
+  <!-- CONTENIDO PRINCIPAL -->
   <main>
-    <!--HERO con video, si no quiero video es posible casmbiarlo a otra cosa-->
-    <!-- El HERO es el tipo carrusel que se ve al inicio de la pagina-->
-      <section class="hero carousel-hero" id="heroVideo">
-  <!-- Carrusel con las imágenes de tu restaurante -->
-  <div class="carousel-container">
-    <div class="slide active" style="background-image: url('img/menu.jpg');"></div>
-    <div class="slide" style="background-image: url('img/reservas.jpg');"></div>
-    <div class="slide" style="background-image: url('img/contacto.jpg');"></div>
-    </div>
+    
+    <!-- CARRUSEL HERO (SECCIÓN INICIO) -->
+    <section id="inicio" class="hero carousel-hero">
+      <div class="carousel-container">
+        <div id="carouselTrack">
+          <div class="carousel-slide" style="background-image: url('img/menu.jpg');"></div>
+          <div class="carousel-slide" style="background-image: url('img/reservas.jpg');"></div>
+          <div class="carousel-slide" style="background-image: url('img/contacto.jpg');"></div>
+        </div>
 
-  <div class="hero-overlay"></div>
-
-  <!-- Botones ajustados a la experiencia del restaurante -->
-  <div class="hero-content container">
-    <div class="hero-actions">
-      <a class="btn primary" href="#menu">Ver Menú</a>
-      <a class="btn outline" href="#reservas">Reservar Mesa</a>
-    </div>
-
-    <!-- Estadísticas adaptadas a Restaurante Rodrigo -->
-    <div class="stats-grid">
-      <div class="stat">
-        <div class="stat-number">+50</div>
-        <div class="stat-label">Platillos Exquisitos</div>
+        <button class="carousel-control prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-control next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+        <div id="carouselDots" class="carousel-dots"></div>
       </div>
-      <div class="stat">
-        <div class="stat-number">+10,000</div>
-        <div class="stat-label">Clientes Satisfechos</div>
-      </div>
-      <div class="stat">
-        <div class="stat-number">15+</div>
-        <div class="stat-label">Años de Tradición</div>
-      </div>
-    </div>
-  </div>
-</section>
 
-  
-      
-        
-          
-    <!--Fin hero y cierra las estadísticas y todo-->
+      <div class="hero-overlay"></div>
 
-    <!--Aqui hay 3 tarjetas para destacar proyectos, ventas, productos o servicios-->
+      <div class="hero-content container">
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">Ver Menú</a>
+          <a class="btn outline" href="#reservas">Reservar Mesa</a>
+        </div>
 
-    <section id="proyectos" class="projects container">
-      <h2>Restaurante EmilianHazan</h2>
-      <p class="lead">¡Descubre lo que es un verdadero corte de carne que chille!.</p>
-
-      <div class="project-cards">
-
-        <article class="card">
-          <div class="card-img" id="antioquia-caucasia"></div>
-          <div class="card-body">
-            <h3>Menú</h3>
-            <p> ¿a que le temes ven a probar las mejores carnes de mexico?.</p>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-number">+50</div>
+            <div class="stat-label">Platillos Exquisitos</div>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img" id="guajira"></div>
-          <div class="card-body">
-            <h3>Reservas</h3>
-            <p>¡te esperamos a que le tienes miedo!</p>
+          <div class="stat">
+            <div class="stat-number">+10,000</div>
+            <div class="stat-label">Clientes Satisfechos</div>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img" id="cordoba"></div>
-          <div class="card-body">
-            <h3>Contacto</h3>
-            <p>espero tu reserva por watsapp. </p>
+          <div class="stat">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Años de Tradición</div>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!--Aqui inicia el contacto y las noticias-->
+    <!-- TARJETAS DESTACADAS (MENÚ Y RESERVAS) -->
+    <section id="servicios" class="projects container">
+      <h2>Nuestros Servicios</h2>
+      <p class="lead">Variedad en nuestra cocina, excelencia en nuestro servicio.</p>
+
+      <div class="project-cards">
+
+        <article id="menu" class="card">
+          <div class="card-img" style="background-image: url('img/menu.jpg');"></div>
+          <div class="card-body">
+            <h3>Menú</h3>
+            <p>Disfruta de exclusivos cortes a la parrilla, acompañados de pastas artesanales y opciones vegetarianas.</p>
+          </div>
+        </article>
+
+        <article id="reservas" class="card">
+          <div class="card-img" style="background-image: url('img/reservas.jpg');"></div>
+          <div class="card-body">
+            <h3>Reservas</h3>
+            <p>¡Reserva en minutos! Elige fecha, hora y número de personas para asegurar tu lugar.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img" style="background-image: url('img/contacto.jpg');"></div>
+          <div class="card-body">
+            <h3>Contacto</h3>
+            <p>Encuéntranos en nuestra ubicación principal o escríbenos directamente para resolver dudas.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- BOLETÍN / CONTACTO -->
     <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
         <div>
-          <h2>¡ven a visitarnos! </h2>
-          <p>Ven y descubre nuestras promociones.</p>
+          <h2>¡Sé el primero en probar lo nuevo!</h2>
+          <p>No te pierdas nuestras novedades y promociones exclusivas.</p>
         </div>
         <form id="subscribeForm" class="subscribe-form" novalidate>
           <input id="email" type="email" placeholder="Tu correo electrónico" required />
           <button class="btn primary" type="submit">Suscribirme</button>
         </form>
-        <div id="formMessage" class="form-message"></div>
       </div>
     </section>
+
   </main>
 
-  <!--AQUI INICIA EL FOOTER-->
-      <footer>
-
+  <!-- PIE DE PÁGINA -->
+  <footer>
     <div class="footer-social">
-    <div class="container social-icons">
-
-      <a href="https://www.instagram.com/_emiliano.hazan_?igsi=Ymo4Y2V2MGZlb3lh&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="instagram">
-      <i class="fa-brands fa-instagram"></i>
-    </a>
-
-      <a href="https://www.instagram.com/_emiliano.hazan_?igsi=Ymo4Y2V2MGZlb3lh&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="tiktok">
-      <i class="fa-brands fa-tiktok"></i>
-    </a>
-    
-    
-  
-  
-  </div>
-  </div>
-
-  <div class="footer-bottom">
-    <div class="container">
-      &copy; <span id="anio"></span> Floria Mixcoac | Todos los derechos reservados 
+      <div class="container social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
     </div>
-  </div>
 
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 Restaurante | Todos los derechos reservados 
+      </div>
+    </div>
   </footer>
+
   <script src="js/script.js"></script>
 </body>
-<!--Google Fonts para agregar fuentes personalizadas,Embed Code,Lobster Two, Caveat, Great Vibes y Playwrite Brasil Guildes-->
-
 </html>
